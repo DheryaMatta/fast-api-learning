@@ -1,4 +1,4 @@
-from fastapi import FastAPI
+from fastapi import FastAPI,HTTPException
 import json
 
 app=FastAPI()
@@ -21,3 +21,13 @@ def view():
     data=load_data()
 
     return data 
+
+@app.get("/patient/{patient_id}")
+def patient(patient_id:str):
+    data = load_data()
+    
+    for patient in data["patients"]:
+        if patient["patient_id"] == patient_id:
+            return patient
+
+    raise HTTPException(status_code=404,detail="patient not found")
