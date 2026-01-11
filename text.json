@@ -1,0 +1,63 @@
+{
+  "hospital_name": "City Care Hospital",
+  "location": "Mumbai, India",
+  "last_updated": "2026-01-02",
+  "patients": [
+    {
+      "patient_id": "P001",
+      "name": "Aarav Sharma",
+      "age": 35,
+      "gender": "Male",
+      "blood_group": "O+",
+      "contact": {
+        "phone": "9876543210",
+        "email": "aarav.sharma@email.com"
+      },
+      "address": "Andheri East, Mumbai",
+      "admission": {
+        "date": "2025-12-28",
+        "department": "Cardiology",
+        "doctor": "Dr. Mehta",
+        "room_number": "ICU-3",
+        "status": "Admitted"
+      },
+      "diagnosis": ["Hypertension", "Chest Pain"],
+      "treatment": {
+        "medications": ["Amlodipine", "Aspirin"],
+        "procedures": ["ECG", "Angiography"]
+      },
+      "billing": {
+        "total_amount": 85000,
+        "insurance": true,
+        "insurance_provider": "Star Health"
+      }
+    },
+    {
+      "patient_id": "P002",
+      "name": "Neha Verma",
+      "age": 28,
+      "gender": "Female",
+      "blood_group": "B+",
+      "contact": {
+        "phone": "9123456780"
+      },
+      "address": "Baner, Pune",
+      "admission": {
+        "date": "2025-12-30",
+        "department": "Orthopedics",
+        "doctor": "Dr. Kulkarni",
+        "room_number": "Ward-12",
+        "status": "Discharged"
+      },
+      "diagnosis": ["Fractured Ankle"],
+      "treatment": {
+        "medications": ["Painkillers"],
+        "procedures": ["X-Ray", "Plaster"]
+      },
+      "billing": {
+        "total_amount": 32000,
+        "insurance": false
+      }
+    }
+  ]
+}
